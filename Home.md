@@ -22,6 +22,6 @@ The software has the same original BioPatRec license, feel free to distribute an
 
 The LSTM network has been added to the graphical interface of BioPatRec and allows the user to choose the number of neurons in the hidden layer. Other changes can be made directly in the code, several configurations of the networks can be tested (maximum number of iterations, hyperparametros, numbers of layers ... atc). To access such functionalities, the user must go to the /biopatrec-4.0/PatRec/LSTM folder, which contains the LSTM_Init.m function, which can be changed according to the network model to be created. Model was developed and tested on Linux.
 
-#Future Implementation 
+# Future Implementation 
 
 An application will be developed in Verilog to simulate an electronic control circuit using the LSTM/CNN networks.
